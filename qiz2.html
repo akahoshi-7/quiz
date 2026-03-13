@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz legal</title>
+    <link rel="stylesheet" href="qiz.css">
+    <script>
+
+
+        // let P = Number(localStorage.getItem("pontos")) || 0;
+        // window.onload = function () {
+        //     document.getElementById("pontos").textContent = "Pontos: " + P;
+
+        // }
+
+
+        function resp(num) {
+            if (num == 3) {
+                alert("Resposta certa")
+                // P++;
+            } else {
+                alert("Resposta Errada")
+            }
+            // localStorage.setItem("pontos", P);
+            window.location.href = ("qiz3.html")
+
+        }
+    </script>
+</head>
+
+<body>
+
+    <main>
+        <div class="quiz">
+            <!-- <span id="pontos">Pontos</span> -->
+            <h1 class="tx">Quem é o criador de Fnaf?</h1>
+            <button id="1" onclick="resp(1)">Markplier</button>
+            <button id="2" onclick="resp(2)">Scott Pilgrim</button>
+            <button id="3" onclick="resp(3)">Scott Cawthon</button>
+            <button id="4" onclick="resp(4)">Matthew Lilard</button>
+        </div>
+    </main>
+    <footer>@ </footer>
+</body>
+
+</html>
